@@ -1542,5 +1542,18 @@ final class BuiltInClasses
         'MaxMind\Db\Reader\InvalidDatabaseException',
         'MaxMind\Db\Reader\Metadata',
         'Relay\TableMetricsSchemaException',
+        'Relay\BlessScanIterator',
+        'Snmp\Mib',
+        'Snmp\OidOutput',
+        'Snmp\Output',
+        'Snmp\StringOutput',
+        'SodiumCryptoXofShake128State',
+        'SodiumCryptoXofShake256State',
+        'SodiumCryptoXofTurboshake128State',
+        'SodiumCryptoXofTurboshake256State',
+        'Time\Duration',
+        'Time\TimeException',
+        'Uri\WhatWg\UrlBuilder',
+        'Uri\WhatWg\UrlPercentEncodingMode',
     ];
 }
